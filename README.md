@@ -28,7 +28,7 @@
 
 ###
 
-<p align="left">Fullstack Web3 Developer & Security Researcher with 5+ years of experience building production-ready dApps, backend systems, and smart contracts. Reported 35+ vulnerabilities with $25k+ rewards, contributing to the security of leading protocols like Eigenlayer and Story. Skilled at bridging backend, frontend, and blockchain layers into secure and scalable products - from Merkle-based profit distribution systems to yield-bearing BTC solutions. Contributed to Openzeppelin, Balancer, Chainlink and Viem repositories.</p>
+<p align="left">Fullstack Web3 Developer & Security Researcher with 5+ years of experience building production-ready dApps, backend systems, and smart contracts. Reported 40+ vulnerabilities with $30k+ rewards, contributing to the security of leading protocols like Eigenlayer and Story. Skilled at bridging backend, frontend, and blockchain layers into secure and scalable products - from Merkle-based profit distribution systems to yield-bearing BTC solutions. Contributed to Openzeppelin, Balancer, Chainlink and Viem repositories.</p>
 
 ###
 
