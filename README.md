@@ -31,18 +31,32 @@
 <p align="left">Fullstack Web3 Developer & Security Researcher with 5+ years of experience building production-ready dApps, backend systems, and smart contracts. Reported 40+ vulnerabilities with $30k+ rewards, contributing to the security of leading protocols like Eigenlayer and Story. Skilled at bridging backend, frontend, and blockchain layers into secure and scalable products - from Merkle-based profit distribution systems to yield-bearing BTC solutions. Contributed to Openzeppelin, Balancer, Chainlink and Viem repositories.</p>
 
 ###
-
-<div align="left">
-  <a href="https://www.youtube.com/@typicalHumanDev" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/1280px-YouTube_full-color_icon_%282017%29.svg.png" width="40" height="40" alt="sherlock logo"  />
-  </a>
-    <a href="https://medium.com/@typicalHuman" target="_blank">
-    <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2iFbTMvEZ1QI6G3LANLWodU41hYqUZVbnvQ&s" width="40" height="40" alt="sherlock logo"  />
-  </a>
-  <a href="https://audits.sherlock.xyz/watson/typicalHuman" target="_blank">
-    <img src="https://avatars.githubusercontent.com/u/112079356?s=200&v=4" width="40" height="40" alt="sherlock logo"  />
-  </a>
-  <a href="https://immunefi.com/profile/typicalhuman/" target="_blank">
-    <img src="https://avatars.githubusercontent.com/u/78231547?s=200&v=4" width="40" height="40" alt="immunefi logo"  />
-  </a>
-</div>
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://www.youtube.com/@typicalHumanDev" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/1280px-YouTube_full-color_icon_%282017%29.svg.png" width="50" height="40" />
+      </a>
+    </td>
+    <td>
+      <a href="https://x.com/typicalHumanDev" target="_blank">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRssPjWdjqhpEmB4aW6vpGXeNFSdICqOlRiA&s" width="40" height="40" />
+      </a>
+    </td>
+    <td>
+      <a href="https://medium.com/@typicalHuman" target="_blank">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2iFbTMvEZ1QI6G3LANLWodU41hYqUZVbnvQ&s" width="40" height="40" />
+      </a>
+    </td>
+    <td>
+      <a href="https://audits.sherlock.xyz/watson/typicalHuman" target="_blank">
+        <img src="https://avatars.githubusercontent.com/u/112079356?s=200&v=4" width="40" height="40" />
+      </a>
+    </td>
+    <td>
+      <a href="https://immunefi.com/profile/typicalhuman/" target="_blank">
+        <img src="https://avatars.githubusercontent.com/u/78231547?s=200&v=4" width="40" height="40" />
+      </a>
+    </td>
+  </tr>
+</table>
