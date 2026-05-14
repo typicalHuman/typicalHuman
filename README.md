@@ -58,5 +58,10 @@
         <img src="https://avatars.githubusercontent.com/u/78231547?s=200&v=4" width="40" height="40" />
       </a>
     </td>
+    <td>
+      <a href="https://play.google.com/store/apps/dev?id=7968272669882345053" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_Play_2022_icon.svg/960px-Google_Play_2022_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="40" height="40" />
+      </a>
+    </td>
   </tr>
 </table>
